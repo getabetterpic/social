@@ -74,5 +74,6 @@
       "style": "css",
       "unitTestRunner": "vitest-angular"
     }
-  }
+  },
+  "nxCloudId": "69e4a4599667cef9dfa28101"
 }
